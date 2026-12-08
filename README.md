@@ -4,13 +4,13 @@
 
 ## 安装
 
-在 Codex 中发送以下提示，使用内置的 Skill Installer 安装 `v1.1.0`。
+在 Codex 中发送以下提示，使用内置的 Skill Installer 安装 `v1.1.1`。
 
 ```text
-使用 $skill-installer 安装 https://github.com/dennis09shi-crypto/product-manager-annual-review/tree/v1.1.0/skills/product-manager-annual-review
+使用 $skill-installer 安装 https://github.com/dennis09shi-crypto/product-manager-annual-review/tree/v1.1.1/skills/product-manager-annual-review
 ```
 
-也可以下载 [GitHub Release](https://github.com/dennis09shi-crypto/product-manager-annual-review/releases/tag/v1.1.0) 的源代码压缩包，解压后将 `skills/product-manager-annual-review` 文件夹复制到个人 Codex 的 `skills` 目录。设置了 `CODEX_HOME` 时使用 `$CODEX_HOME/skills`，否则使用 `~/.codex/skills`。
+也可以下载 [GitHub Release](https://github.com/dennis09shi-crypto/product-manager-annual-review/releases/tag/v1.1.1) 的源代码压缩包，解压后将 `skills/product-manager-annual-review` 文件夹复制到个人 Codex 的 `skills` 目录。设置了 `CODEX_HOME` 时使用 `$CODEX_HOME/skills`，否则使用 `~/.codex/skills`。
 
 已安装旧版时，先备份现有的 `product-manager-annual-review` 文件夹，再用新版同名 Skill 文件夹替换。若有个人修改，先核对差异。
 
@@ -18,8 +18,18 @@
 
 ## 使用
 
+建议先自己思考，再与 AI 一起完善，减少对 AI 的过度依赖。
+
+1. 按复盘模版的逻辑，先独立写出基本框架、关键事实、初步判断和疑问。初稿可以粗糙。
+2. 把已写好的内容交给 Skill，与 AI 一起追问原因、检查证据、讨论其他解释，补充并完善内容。
+3. 自己核实事实和最终判断。表达时说人话，用简单的语言把复杂的事情说清楚，切勿用复杂的语言描述简单的事情。
+
+初稿形成后，可以这样调用。
+
 ```text
-使用 $product-manager-annual-review，根据我提供的年度目标、业务指标和关键项目，复盘我的个人能力与负责模块，并制定下一年的行动计划。
+使用 $product-manager-annual-review，和我一起完善下面这份年度复盘初稿。先指出逻辑不清、缺少证据和值得继续追问的地方，再结合我的回答补充和修改。保留我的原意，说人话，用简单的语言把复杂的事情说清楚。
+
+［粘贴自己梳理的框架和内容］
 ```
 
 复盘先统一问题定义、拆解与分析逻辑，主动检查反例和其他解释，沿「结果 → 核心策略 → 关键方向 → 目标」逆向检验。
@@ -39,10 +49,12 @@ This Codex skill reviews a product manager’s capabilities, the product area th
 To install, send this prompt to Codex:
 
 ```text
-Use $skill-installer to install https://github.com/dennis09shi-crypto/product-manager-annual-review/tree/v1.1.0/skills/product-manager-annual-review
+Use $skill-installer to install https://github.com/dennis09shi-crypto/product-manager-annual-review/tree/v1.1.1/skills/product-manager-annual-review
 ```
 
 Invoke it with `$product-manager-annual-review` on the next turn. You can also fill in the [blank Markdown template](skills/product-manager-annual-review/assets/annual-review-template.md) directly.
+
+Start by thinking through the template yourself and writing an outline, facts, initial judgments, and open questions. Then bring that draft to the skill to discuss gaps, challenge assumptions, and improve the review together. Verify the facts and make the final judgments yourself. Use simple, concrete language to explain complex work clearly.
 
 ## 许可证 / License
 
