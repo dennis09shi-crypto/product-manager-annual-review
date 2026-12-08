@@ -34,7 +34,7 @@
 
 ## English
 
-This Codex skill reviews a product manager’s capabilities, the product area they own, or both. It uses five steps: review goals, reconstruct the timeline, diagnose causes, capture lessons, and plan next year’s actions. The default output language is Chinese.
+This Codex skill reviews a product manager’s capabilities, the product area they own, or both. It uses five steps to review goals, reconstruct the initial business state and growth paths, diagnose causes, capture lessons, and plan next year’s Q1–Q2 actions. It also includes reflection on people who provided insight and support. The default output language is Chinese.
 
 To install, send this prompt to Codex:
 
